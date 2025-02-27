@@ -6,7 +6,7 @@
 ## Integrantes:
 
 * Diana Rocio Nieves Cabrera 
-* Estaban Geovanny Molina Chiriboga.
+* Esteban Geovanny Molina Chiriboga.
 * Danny Efrain Sigcho Taday
 
 
