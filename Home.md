@@ -295,7 +295,7 @@ echo "<h1>Servidor de sistemas2025.com</h1>" | sudo tee /var/www/sistemas2025.co
 Reinicamos
 sudo systemctl restart nginx
 
-Verificamos que la configuración del DNS esté correcta.
+## Verificamos que la configuración del DNS esté correcta.
 
 Se adjuntan las respectivas evidencias.
 
@@ -309,7 +309,7 @@ Abrimos Windows y realizamos ping al dominio para comprobar la funcionalidad
 ![image](https://github.com/user-attachments/assets/0b2b2db1-91d7-42fa-b938-482cfa13c4af)
  
 
-## Instalación de Posfix y Dovecot
+# Instalación de Posfix y Dovecot
 
 Instalamos los paquetes necesarios 
 
@@ -651,9 +651,9 @@ Después de reiniciarse, aparecerá una ventana donde se ingresa el usuario root
 
 ![image](https://github.com/user-attachments/assets/20a6e4b1-c9e5-4bb6-b9d1-2da4885279d4)
 
-## Acceso al servidor de Isabel
+## Acceso al servidor de Issabel
 
-Abrir en un navegador y acceder a https://sistemas2025.com para entrar a la interfaz web de administración del sistema Issabel. A través de esta interfaz, se puede gestionar todas las funcionalidades del sistema. Ingresar con el usuario admin y la contraseña que se creó previamente.
+Abrir en un navegador para entrar a la interfaz web de administración del sistema Issabel. A través de esta interfaz, se puede gestionar todas las funcionalidades del sistema. Ingresar con el usuario admin y la contraseña que se creó previamente.
 
 ## Configuración de extensión telefónica   
 
