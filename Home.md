@@ -576,11 +576,11 @@ diana@sistemas2025.com
 ```
 ![image](https://github.com/user-attachments/assets/aea91422-cd89-4d6b-97c2-ab2e00f85458)
 
-# Envió de correos usando Thunderbird
+## Envió de correos usando Thunderbird
 
-Una vez registrado los usuarios procedemos a enviar un mensaje
+Una vez registrado los usuarios procedemos a enviar un mensaje.
 
-En este caso ingresamos en la terminal del servidor y agregamos el asunto y el contenido del mensaje que queramos enviar al usuario diana.
+En este caso, ingresamos en la terminal del servidor, agregamos el asunto y el contenido del mensaje que queramos enviar al usuario diana.
 
 ![Imagen de WhatsApp 2025-02-26 a las 20 58 30_af36cd21](https://github.com/user-attachments/assets/881bf055-5a97-42c6-9ab1-dbbbb22e4f29)
 
@@ -603,7 +603,7 @@ Una vez dentro nos aparecerá esta ventana, en el cual vamos ha redactar el mens
 Listo como se puedo evidenciar los mensajes fueron transmitidos correctamente.
 
 
-Instalación del servidor Issabel en VirtualBox
+# Instalación del servidor Issabel en VirtualBox
 
 Abrir el navegador web y nos dirigirse a la página oficial para descargarlo mediante el siguiente enlace: https://www.issabel.org/
 
@@ -671,7 +671,7 @@ Luego, se configuran las extensiones, dominio y automáticamente se registrarán
 ![Captura de pantalla 2025-01-28 103614](https://github.com/user-attachments/assets/ca55a2a9-1a98-4549-8cbb-86efe5782b6d)
 
 
-Verificación del función correcto
+## Verificación del función correcto
 
 A través del intercambio de llamadas, comprobaremos que opera de manera correcta, a continuación se presenta la evidencia respectiva.
 
@@ -682,10 +682,12 @@ A través del intercambio de llamadas, comprobaremos que opera de manera correct
  
 # Conclusión
 A través de la configuración del servidor DNS y la solución de nombres, logramos una integración efectiva del dominio con los servidores de correo, Thunderbird y Issabel. Esta configuración permite una administración centralizada y fácil, garantizando la conexión y funcionamiento de nuestros servicios con mayor seguridad y efectividad.
+
 # Recomendaciones
 Disponer de una tamaño de memoria de 8 GB de RAM.
 Crear copias de seguridad para que no se pierdan los datos. 
 Comprobar la funcionalidad de cada servidor.
+
 # Referencias
 
 Tutospc. (2024, 20 julio). CONFIGURACION DEL SERVICIO CORREO DE POSTFIX EN CENTOS 9 [Vídeo]. YouTube. https://www.youtube.com/watch?v=bJ4t9PZewsA
