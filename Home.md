@@ -227,8 +227,63 @@ Recargar la configuración del servicio named:
 ```
 sudo systemctl reload named
 ```
+## Configurar el cliente para usar el DNS local
+Ingresamos a /etc/host y vamos agregar sistemas2025.com para que el asocie con la 
+dirección IP. 
+Para eso ejecutamos el siguiente comando:  
+```
+sudo nano /etc/hosts 
+```
 
-Mediante el comando nslookup, verificar que la configuración del DNS esté correcta.
+Agregar la siguiente línea:
+
+```
+192.168.18.21 sistemas2025.com
+```
+
+![image](https://github.com/user-attachments/assets/d03b7abf-affd-47f1-a3ae-804b3c886384)
+
+Configuración de nginx 
+
+Creamos un archivo de configuración para editar y modificar el dominio mediante el siguiente comando: 
+
+```
+sudo nano /etc/nginx/conf.d/sistemas2025.com 
+```
+Una vez dentro del archivo de configuración, añadimos las siguientes líneas que se logran ver a 
+continuación.
+
+```
+server {
+    listen 80;
+    server_name sistemas2025.com ;
+
+    root /var/www/sistemas2025.com 
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}
+```
+Guardamos los cambios con crtl + o, damos un ENTER cerramos con crtl + x 
+Después creamos el directorio para el sitio web, ejecutamos el siguiente comando: 
+
+```
+sudo mkdir -p /var/www/sistemas2025.com
+```
+
+Luego creamos un archivo index.html que nos ayudara a comprobar que la página web funcione de 
+manera correcta. 
+
+```
+echo "<h1>Servidor de sistemas2025.com</h1>" | sudo tee /var/www/sistemas2025.com/index.html 
+```
+
+Reinicamos
+sudo systemctl restart nginx
+
+Verificamos que la configuración del DNS esté correcta.
 
 Se adjuntan las respectivas evidencias.
 
