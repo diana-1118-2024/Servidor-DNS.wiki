@@ -684,8 +684,11 @@ A través del intercambio de llamadas, comprobaremos que opera de manera correct
 A través de la configuración del servidor DNS y la solución de nombres, logramos una integración efectiva del dominio con los servidores de correo, Thunderbird y Issabel. Esta configuración permite una administración centralizada y fácil, garantizando la conexión y funcionamiento de nuestros servicios con mayor seguridad y efectividad.
 
 # Recomendaciones
+
 Disponer de una tamaño de memoria de 8 GB de RAM.
+
 Crear copias de seguridad para que no se pierdan los datos. 
+
 Comprobar la funcionalidad de cada servidor.
 
 # Referencias
