@@ -573,7 +573,7 @@ danny12@sistemas2025.com
 ```
 ![image](https://github.com/user-attachments/assets/f525137b-223f-43be-8415-4a3df4ffd1ae)
 
-Thunderbird cliente
+Thunderbird cliente 1 pc
 ```
 diana@sistemas2025.com
 ```
@@ -601,9 +601,37 @@ Una vez dentro nos aparecerá esta ventana, en el cual vamos ha redactar el mens
 
 ![image](https://github.com/user-attachments/assets/3f466abc-09fc-4b14-a8fe-2e8ec5493716)
 
+Mensaje transmitido.
+
 ![image](https://github.com/user-attachments/assets/eb7824b5-3fff-4699-86a7-f87509a23ae8)
 
-Listo como se puedo evidenciar los mensajes fueron transmitidos correctamente.
+## Mensaje 3
+
+Después de enviar el correo desde el usuario danny al usuario diana, procedemos a gestionar la respuesta correspondiente al mensaje recibido.
+
+![image](https://github.com/user-attachments/assets/c2a9454d-a325-40a3-b0d0-2455aaab1684)
+
+Listo como se pudo evidenciar el mensaje fue enviado correctamente.
+
+Thunderbird cliente 2 (Celular)
+
+Accedemos a la configuración de Thunderbird en la sección **Exportar para dispositivos**, donde se puede visualizar el código QR y la información necesaria para registrar un dispositivo. Luego, abrimos Thunderbird en el celular, escaneamos el código QR y, mediante este proceso, el usuario quedará registrado para enviar y recibir correos.
+
+![image](https://github.com/user-attachments/assets/2e2fecf5-dfe1-44d4-9a61-482f5299b996)
+
+![image](https://github.com/user-attachments/assets/69e07df2-766a-4582-a2c0-493d792a3288)
+
+Procederemos a redactar el correo saliente con los parámetros requeridos.
+
+![image](https://github.com/user-attachments/assets/e47c5daf-44f4-4b74-bcb8-5ff086fe9644)
+
+
+El correo ha sido recibido satisfactoriamente.
+
+![image](https://github.com/user-attachments/assets/c8ce0f59-d031-4c91-89e5-f68859dc3549)
+
+
+
 
 
 # Instalación del servidor Issabel en VirtualBox
