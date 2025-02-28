@@ -304,10 +304,12 @@ dig@192.168.18.21 mail.sistemas operativos
 ```
 ![Captura de pantalla 2025-02-26 193613](https://github.com/user-attachments/assets/0773ce47-99f9-41c5-ae3c-60acf91b3fa3)
 
-Abrimos Windows y realizamos ping al dominio para comprobar la funcionalidad 
+Abrimos el navegador y ponemos el dominio para comprobar la funcionalidad. 
 
-![image](https://github.com/user-attachments/assets/0b2b2db1-91d7-42fa-b938-482cfa13c4af)
- 
+![image](https://github.com/user-attachments/assets/9ba59c7e-ebf8-4906-bf33-2bd0f4340988)
+
+![image](https://github.com/user-attachments/assets/ed1e6f13-ea00-482d-87f0-b982bca89580)
+
 
 # Instalación de Posfix y Dovecot
 
@@ -557,6 +559,7 @@ Instalamos los paquetes necesarios en el servidor
 sudo dnf install thunderbird
 ```
 También instalamos Thunderbird en el cliente del servidor y ejecutarlo:
+
 Ingresamos en el siguiente enlace en nuestro navegador para descargarlo:
 
 ```
