@@ -304,7 +304,7 @@ dig@192.168.18.21 mail.sistemas operativos
 ```
 ![Captura de pantalla 2025-02-26 193613](https://github.com/user-attachments/assets/0773ce47-99f9-41c5-ae3c-60acf91b3fa3)
 
-Abrimos el navegador y ponemos el dominio para comprobar la funcionalidad. 
+## Abrimos el navegador y ponemos el dominio para comprobar la funcionalidad. 
 
 ![image](https://github.com/user-attachments/assets/9ba59c7e-ebf8-4906-bf33-2bd0f4340988)
 
@@ -553,6 +553,7 @@ useradd nombre de usuario
 passwd nombre de usuario
 ```
 ## Instalación de Thunderbird
+
 Instalamos los paquetes necesarios en el servidor
 
 ```
@@ -588,6 +589,7 @@ En este caso, ingresamos en la terminal del servidor, agregamos el asunto y el c
 ![Imagen de WhatsApp 2025-02-26 a las 20 58 30_af36cd21](https://github.com/user-attachments/assets/881bf055-5a97-42c6-9ab1-dbbbb22e4f29)
 
 ## Visualización del correo 
+
 Como se puede observar el asunto se ha enviado y recibido correctamente.
 
 ![Imagen de WhatsApp 2025-02-26 a las 20 58 30_5585ac1f](https://github.com/user-attachments/assets/cebeb14d-71d4-41d2-9155-20cca521186b)
@@ -613,7 +615,7 @@ Después de enviar el correo desde el usuario danny al usuario diana, procedemos
 
 Listo como se pudo evidenciar el mensaje fue enviado correctamente.
 
-Thunderbird cliente 2 (Celular)
+Thunderbird (Celular)
 
 Accedemos a la configuración de Thunderbird en la sección **Exportar para dispositivos**, donde se puede visualizar el código QR y la información necesaria para registrar un dispositivo. Luego, abrimos Thunderbird en el celular, escaneamos el código QR y, mediante este proceso, el usuario quedará registrado para enviar y recibir correos.
 
@@ -626,7 +628,7 @@ Procederemos a redactar el correo saliente con los parámetros requeridos.
 ![image](https://github.com/user-attachments/assets/e47c5daf-44f4-4b74-bcb8-5ff086fe9644)
 
 
-El correo ha sido recibido satisfactoriamente.
+## El correo ha sido recibido satisfactoriamente.
 
 ![image](https://github.com/user-attachments/assets/c8ce0f59-d031-4c91-89e5-f68859dc3549)
 
